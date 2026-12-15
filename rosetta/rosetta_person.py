@@ -1,54 +1,53 @@
+from pydantic import BaseModel
 
 from .rosetta_employee_association import RosettaEmployeeAssociation
 from .rosetta_student_association import RosettaStudentAssociation
 
-class RosettaPerson:
-    def __init__(self):
-        self.iam_id = ""
-        self.login_id = ""
-        self.mothra_id = ""
-        self.employee_id = ""
-        self.student_id = ""
-        self.pidm = ""
-        self.ucnet_id = ""
-        self.cpe_id = ""
-        self.affiliate_id = ""
-        self.display_name = ""
-        self.mail_id_campus = ""
-        self.mail_id_health = ""
-        self.email_address_campus = ""        
-        self.email_address_health = ""
-        self.lived_first_name = ""
-        self.lived_last_name = ""
-        self.lived_pronouns = ""
-        self.provisioning_status_primary = ""
-        self.provisioning_status_employee = ""
-        self.provisioning_status_faculty = ""
-        self.provisioning_status_student = ""
-        self.provisioning_status_student_applicant = ""
-        self.provisioning_status_cpe_affiliate = ""
-        self.provisioning_status_temporary_affiliate = ""
-        self.affiliation_employee = False
-        self.affiliation_faculty = False
-        self.affiliation_student = False
-        self.affiliation_student_applicant = False
-        self.affiliation_health_affiliate = False
-        self.affiliation_temporary_affiliate = False
-        self.employment_is_academic = False
-        self.employment_is_academic_senate = False
-        self.employment_is_academic_federation = False
-        self.employment_is_faculty = False
-        self.employment_is_teaching_faculty = False
-        self.employment_is_ladder_rank = False
-        self.employment_is_without_salary = False
-        self.employment_is_msp = False
-        self.employment_is_ssp = False
-        self.employment_is_manager = False
-        self.employment_is_campus_employee = False
-        self.employment_is_health_employee = False
-        self.create_date = ""
-        self.modified_date = ""
-        self.student_associations: list[RosettaStudentAssociation] = []
-        self.employee_associations: list[RosettaEmployeeAssociation] = []
 
-
+class RosettaPerson(BaseModel):
+    iam_id: str = ""
+    login_id: str = ""
+    mothra_id: str = ""
+    employee_id: str = ""
+    student_id: str = ""
+    pidm: str = ""
+    ucnet_id: str = ""
+    cpe_id: str = ""
+    affiliate_id: str = ""
+    display_name: str = ""
+    mail_id_campus: str = ""
+    mail_id_health: str = ""
+    email_address_campus: str = ""
+    email_address_health: str = ""
+    lived_first_name: str = ""
+    lived_last_name: str = ""
+    lived_pronouns: str = ""
+    provisioning_status_primary: str = ""
+    provisioning_status_employee: str = ""
+    provisioning_status_faculty: str = ""
+    provisioning_status_student: str = ""
+    provisioning_status_student_applicant: str = ""
+    provisioning_status_cpe_affiliate: str = ""
+    provisioning_status_temporary_affiliate: str = ""
+    affiliation_employee: bool = False
+    affiliation_faculty: bool = False
+    affiliation_student: bool = False
+    affiliation_student_applicant: bool = False
+    affiliation_health_affiliate: bool = False
+    affiliation_temporary_affiliate: bool = False
+    employment_is_academic: bool = False
+    employment_is_academic_senate: bool = False
+    employment_is_academic_federation: bool = False
+    employment_is_faculty: bool = False
+    employment_is_teaching_faculty: bool = False
+    employment_is_ladder_rank: bool = False
+    employment_is_without_salary: bool = False
+    employment_is_msp: bool = False
+    employment_is_ssp: bool = False
+    employment_is_manager: bool = False
+    employment_is_campus_employee: bool = False
+    employment_is_health_employee: bool = False
+    create_date: str = ""
+    modified_date: str = ""
+    student_associations: list[RosettaStudentAssociation] = []
+    employee_associations: list[RosettaEmployeeAssociation] = []

@@ -5,12 +5,13 @@ build-backend = "setuptools.build_meta"
 [project]
 name = "ucd-coe-rosetta-py"
 version = "1.0.0"
-requires-python = ">=3.10"
+requires-python = ">=3.11"
 dependencies = [
+    "pydantic>=2.14.4",
+    "pydantic-settings>=2.16.4",
     "python-dotenv>=1.0.1",
-    "requests>=2.32.5"
+    "requests>=2.32.5",
 ]
-
 authors = [
 
     { name = "Ben Clark", email = "benclark@ucdavis.edu" },
@@ -19,3 +20,20 @@ authors = [
     { name = "Steve Pigg", email = "sapigg@ucdavis.edu" },
     { name = "Wilson Miller", email = "wamiller@ucdavis.edu" }
 ]
+
+[project.scripts]
+rosetta = "rosetta.cli:main"
+
+[dependency-groups]
+dev = [
+    "pytest>=9.2.0",
+    "pytest-cov>=7.1.0",
+    "ruff>=0.17.6",
+]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+
+[tool.coverage.run]
+source = ["rosetta"]
+omit = ["tests/*"]

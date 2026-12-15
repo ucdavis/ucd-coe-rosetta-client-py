@@ -1,0 +1,11 @@
+Metadata-Version: 2.4
+Name: ucd-coe-rosetta-py
+Version: 1.0.0
+Author-email: Ben Clark <benclark@ucdavis.edu>, Dean Bunn <dbunn@ucdavis.edu>, Reuben Castelino <rtcastelino@ucdavis.edu>, Steve Pigg <sapigg@ucdavis.edu>, Wilson Miller <wamiller@ucdavis.edu>
+Requires-Python: >=3.11
+License-File: LICENSE.txt
+Requires-Dist: pydantic>=2.14.4
+Requires-Dist: pydantic-settings>=2.16.4
+Requires-Dist: python-dotenv>=1.0.1
+Requires-Dist: requests>=2.32.5
+Dynamic: license-file
